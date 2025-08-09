@@ -1,0 +1,71 @@
+body {
+  font-family: Arial, sans-serif;
+  background: #f7f5f2; /* Soft açık zemin */
+  margin: 0;
+  padding: 0;
+  color: #333;
+}
+
+header {
+  background: #0a2647; /* Lacivert */
+  color: #fff;
+  text-align: center;
+  padding: 40px 20px;
+}
+
+header .profil-foto {
+  width: 120px; /* Profil foto boyutu */
+  height: 120px;
+  border-radius: 50%;
+  border: 3px solid #fff;
+  object-fit: cover;
+  margin-bottom: 15px;
+}
+
+header h1 {
+  margin: 10px 0 5px 0;
+}
+
+header p {
+  margin: 5px 0;
+}
+
+main {
+  max-width: 900px;
+  margin: 40px auto;
+  padding: 0 20px;
+}
+
+.kart {
+  background: #fff; /* Kart zemin */
+  border-radius: 8px;
+  box-shadow: 0 0 10px rgba(0,0,0,0.1);
+  padding: 20px;
+  margin-bottom: 20px;
+}
+
+.kart h2 {
+  color: #0a2647; /* Kart başlıkları lacivert */
+}
+
+.kart ul {
+  padding-left: 20px;
+}
+
+.kart a {
+  color: #0a2647;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.kart a:hover {
+  text-decoration: underline;
+}
+
+footer {
+  background: #0a2647; /* Footer lacivert */
+  color: white;
+  text-align: center;
+  padding: 20px;
+  margin-top: 40px;
+}
